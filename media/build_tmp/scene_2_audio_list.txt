@@ -1,0 +1,4 @@
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s02_01_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s02_02_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s02_03_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s02_04_padded.wav'

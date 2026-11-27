@@ -1,0 +1,305 @@
+{
+  "voice": "en-US-AriaNeural",
+  "rate": "-4%",
+  "scene_audio_durations": {
+    "1": 30.452,
+    "2": 42.808,
+    "3": 57.64,
+    "4": 55.312,
+    "5": 74.828,
+    "6": 28.68
+  },
+  "total_audio_duration": 289.72,
+  "segments": [
+    {
+      "id": "s01_01",
+      "scene": 1,
+      "spoken": "Imagine standing at a single point on a smooth, curved landscape.",
+      "caption": "Imagine standing at a single point on a smooth, curved landscape.",
+      "speech_duration": 5.016,
+      "pause_after": 0.6,
+      "total_duration": 5.616,
+      "audio_file": "audio/segments/s01_01_padded.wav"
+    },
+    {
+      "id": "s01_02",
+      "scene": 1,
+      "spoken": "If you stood at this point on a landscape, and wanted to move uphill as quickly as possible, how would you know which direction to choose?",
+      "caption": "If you wanted to move uphill as quickly as possible, how would you know which direction to choose?",
+      "speech_duration": 8.328,
+      "pause_after": 0.7,
+      "total_duration": 9.028,
+      "audio_file": "audio/segments/s01_02_padded.wav"
+    },
+    {
+      "id": "s01_03",
+      "scene": 1,
+      "spoken": "From here, infinitely many paths branch outward. Some climb gently, some stay level, and one climbs steeper than all the rest.",
+      "caption": "Infinitely many paths branch outward\u2014some gentle, some level, and one steeper than all the rest.",
+      "speech_duration": 9.792,
+      "pause_after": 0.6,
+      "total_duration": 10.392,
+      "audio_file": "audio/segments/s01_03_padded.wav"
+    },
+    {
+      "id": "s01_04",
+      "scene": 1,
+      "spoken": "The tool that finds that exact direction is called the gradient.",
+      "caption": "The tool that finds that exact direction is called the gradient.",
+      "speech_duration": 4.416,
+      "pause_after": 1.0,
+      "total_duration": 5.416,
+      "audio_file": "audio/segments/s01_04_padded.wav"
+    },
+    {
+      "id": "s02_01",
+      "scene": 2,
+      "spoken": "To see how it works, let us study a clean, concrete surface: f of x, y equals x squared plus y squared, divided by two.",
+      "caption": "Consider the scalar function: f(x, y) = (x\u00b2 + y\u00b2) / 2.",
+      "speech_duration": 9.672,
+      "pause_after": 0.5,
+      "total_duration": 10.172,
+      "audio_file": "audio/segments/s02_01_padded.wav"
+    },
+    {
+      "id": "s02_02",
+      "scene": 2,
+      "spoken": "This is a scalar function of two variables. You pick an input pair, x and y, on the flat ground plane, and the function assigns a single height, z, above it.",
+      "caption": "Each input pair (x, y) on the ground plane produces one height z on the surface.",
+      "speech_duration": 11.928,
+      "pause_after": 0.5,
+      "total_duration": 12.428,
+      "audio_file": "audio/segments/s02_02_padded.wav"
+    },
+    {
+      "id": "s02_03",
+      "scene": 2,
+      "spoken": "Let us focus on one specific location: the point P at one, comma, one.",
+      "caption": "Let us focus on the point P = (1, 1).",
+      "speech_duration": 6.024,
+      "pause_after": 0.4,
+      "total_duration": 6.424,
+      "audio_file": "audio/segments/s02_03_padded.wav"
+    },
+    {
+      "id": "s02_04",
+      "scene": 2,
+      "spoken": "Substituting x equals one and y equals one gives a height of one squared plus one squared over two, which equals one. So on the surface, our point sits at height z equals one.",
+      "caption": "At P = (1, 1), the height is f(1, 1) = (1\u00b2 + 1\u00b2) / 2 = 1.",
+      "speech_duration": 12.984,
+      "pause_after": 0.8,
+      "total_duration": 13.784,
+      "audio_file": "audio/segments/s02_04_padded.wav"
+    },
+    {
+      "id": "s03_01",
+      "scene": 3,
+      "spoken": "At the point one, one, the surface slopes upward, but how steep is it? To measure slope in two dimensions, we can slice the landscape one direction at a time.",
+      "caption": "To measure slope in two dimensions, we slice the landscape one direction at a time.",
+      "speech_duration": 11.208,
+      "pause_after": 0.5,
+      "total_duration": 11.708,
+      "audio_file": "audio/segments/s03_01_padded.wav"
+    },
+    {
+      "id": "s03_02",
+      "scene": 3,
+      "spoken": "First, hold y fixed at one and move only along x. Along this cross-section, the partial derivative with respect to x is simply x. At x equals one, that slope is one.",
+      "caption": "Hold y fixed and move along x: \u2202f/\u2202x = x. At (1, 1), the x-slope is 1.",
+      "speech_duration": 13.92,
+      "pause_after": 0.5,
+      "total_duration": 14.42,
+      "audio_file": "audio/segments/s03_02_padded.wav"
+    },
+    {
+      "id": "s03_03",
+      "scene": 3,
+      "spoken": "Next, hold x fixed at one and move only along y. The partial derivative with respect to y is y. At y equals one, this slope is also one.",
+      "caption": "Hold x fixed and move along y: \u2202f/\u2202y = y. At (1, 1), the y-slope is also 1.",
+      "speech_duration": 12.264,
+      "pause_after": 0.5,
+      "total_duration": 12.764,
+      "audio_file": "audio/segments/s03_03_padded.wav"
+    },
+    {
+      "id": "s03_04",
+      "scene": 3,
+      "spoken": "Each partial derivative captures the rate of change along a single axis. When we pack both partial derivatives into one column vector, we form the gradient, written nabla f.",
+      "caption": "Packing both partial derivatives into one vector forms the gradient, \u2207f.",
+      "speech_duration": 12.384,
+      "pause_after": 0.5,
+      "total_duration": 12.884,
+      "audio_file": "audio/segments/s03_04_padded.wav"
+    },
+    {
+      "id": "s03_05",
+      "scene": 3,
+      "spoken": "At P equals one, one, the gradient vector is one, one.",
+      "caption": "At P = (1, 1), the gradient vector is \u2207f(1, 1) = [1, 1]\u1d40.",
+      "speech_duration": 5.064,
+      "pause_after": 0.8,
+      "total_duration": 5.864,
+      "audio_file": "audio/segments/s03_05_padded.wav"
+    },
+    {
+      "id": "s04_01",
+      "scene": 4,
+      "spoken": "But why does this vector point in the steepest uphill direction? To see the answer clearly, let us look straight down from above and draw contour lines.",
+      "caption": "Looking straight down, we can represent the surface using contour lines.",
+      "speech_duration": 10.176,
+      "pause_after": 0.5,
+      "total_duration": 10.676,
+      "audio_file": "audio/segments/s04_01_padded.wav"
+    },
+    {
+      "id": "s04_02",
+      "scene": 4,
+      "spoken": "Each contour connects points of equal height. For x squared plus y squared over two, those level curves are concentric circles.",
+      "caption": "Each contour connects points of equal height\u2014here, concentric circles.",
+      "speech_duration": 9.624,
+      "pause_after": 0.5,
+      "total_duration": 10.124,
+      "audio_file": "audio/segments/s04_02_padded.wav"
+    },
+    {
+      "id": "s04_03",
+      "scene": 4,
+      "spoken": "Here is our point P at one, one, sitting on the contour of height one. Now watch what happens when we draw the gradient vector one, one.",
+      "caption": "At P = (1, 1), the gradient vector [1, 1]\u1d40 points radially outward.",
+      "speech_duration": 9.72,
+      "pause_after": 0.5,
+      "total_duration": 10.22,
+      "audio_file": "audio/segments/s04_03_padded.wav"
+    },
+    {
+      "id": "s04_04",
+      "scene": 4,
+      "spoken": "Notice the geometry: the gradient is perpendicular to the contour line at P. Moving tangent to the circle keeps your height constant, so the rate of change is zero.",
+      "caption": "The gradient is perpendicular to the contour. Moving along the contour gives zero height change.",
+      "speech_duration": 10.656,
+      "pause_after": 0.5,
+      "total_duration": 11.156,
+      "audio_file": "audio/segments/s04_04_padded.wav"
+    },
+    {
+      "id": "s04_05",
+      "scene": 4,
+      "spoken": "To gain height as fast as possible, you must cross the contour lines at a right angle. The gradient points directly toward higher contours, while the negative gradient points downhill.",
+      "caption": "Crossing contours at a right angle changes height fastest: +\u2207f points uphill, \u2212\u2207f points downhill.",
+      "speech_duration": 12.336,
+      "pause_after": 0.8,
+      "total_duration": 13.136,
+      "audio_file": "audio/segments/s04_05_padded.wav"
+    },
+    {
+      "id": "s05_01",
+      "scene": 5,
+      "spoken": "Let us test this with numbers. Suppose we want to measure the exact slope along any chosen unit direction from P equals one, one.",
+      "caption": "Let us test this numerically by measuring the slope along two unit directions from P = (1, 1).",
+      "speech_duration": 9.744,
+      "pause_after": 0.5,
+      "total_duration": 10.244,
+      "audio_file": "audio/segments/s05_01_padded.wav"
+    },
+    {
+      "id": "s05_02",
+      "scene": 5,
+      "spoken": "First, take the unit vector u in the direction of the gradient: one over the square root of two, times the vector one, one.",
+      "caption": "First, take the gradient's unit direction: u = (1/\u221a2)[1, 1]\u1d40.",
+      "speech_duration": 8.52,
+      "pause_after": 0.4,
+      "total_duration": 8.92,
+      "audio_file": "audio/segments/s05_02_padded.wav"
+    },
+    {
+      "id": "s05_03",
+      "scene": 5,
+      "spoken": "The directional derivative along u is the dot product of the gradient with u. One times one over root two, plus one times one over root two, equals the square root of two, about one point four one four.",
+      "caption": "Directional derivative: D_u f(1,1) = \u2207f(1,1) \u00b7 u = \u221a2 \u2248 1.414.",
+      "speech_duration": 14.208,
+      "pause_after": 0.5,
+      "total_duration": 14.708,
+      "audio_file": "audio/segments/s05_03_padded.wav"
+    },
+    {
+      "id": "s05_04",
+      "scene": 5,
+      "spoken": "Now compare that with a different unit direction: v equals one, zero, pointing purely along the x-axis.",
+      "caption": "Compare with another unit direction: v = [1, 0]\u1d40 along the x-axis.",
+      "speech_duration": 7.8,
+      "pause_after": 0.4,
+      "total_duration": 8.2,
+      "audio_file": "audio/segments/s05_04_padded.wav"
+    },
+    {
+      "id": "s05_05",
+      "scene": 5,
+      "spoken": "Taking the dot product of the gradient one, one with v equals one, zero gives a directional derivative of just one.",
+      "caption": "Here, D_v f(1,1) = \u2207f(1,1) \u00b7 v = 1.",
+      "speech_duration": 8.064,
+      "pause_after": 0.5,
+      "total_duration": 8.564,
+      "audio_file": "audio/segments/s05_05_padded.wav"
+    },
+    {
+      "id": "s05_06",
+      "scene": 5,
+      "spoken": "Why is u steeper than v? Because the dot product equals the length of the gradient, times the cosine of the angle between them.",
+      "caption": "The dot product equals ||\u2207f|| \u00b7 cos(\u03b8), where \u03b8 is the angle from the gradient.",
+      "speech_duration": 9.048,
+      "pause_after": 0.4,
+      "total_duration": 9.448,
+      "audio_file": "audio/segments/s05_06_padded.wav"
+    },
+    {
+      "id": "s05_07",
+      "scene": 5,
+      "spoken": "Cosine reaches its maximum value of one only when the angle is zero\u2014meaning your direction aligns perfectly with the gradient. And that maximum slope is the gradient's own magnitude, the square root of two.",
+      "caption": "When aligned with \u2207f (\u03b8 = 0), cos(\u03b8) = 1, giving the maximum slope ||\u2207f(1,1)|| = \u221a2.",
+      "speech_duration": 13.944,
+      "pause_after": 0.8,
+      "total_duration": 14.744,
+      "audio_file": "audio/segments/s05_07_padded.wav"
+    },
+    {
+      "id": "s06_01",
+      "scene": 6,
+      "spoken": "Let us step back and summarize what we discovered.",
+      "caption": "Let us summarize what we discovered.",
+      "speech_duration": 3.744,
+      "pause_after": 0.4,
+      "total_duration": 4.144,
+      "audio_file": "audio/segments/s06_01_padded.wav"
+    },
+    {
+      "id": "s06_02",
+      "scene": 6,
+      "spoken": "First, the gradient combines a function's partial derivatives into a single vector.",
+      "caption": "1. The gradient combines partial derivatives into a single vector.",
+      "speech_duration": 5.952,
+      "pause_after": 0.4,
+      "total_duration": 6.352,
+      "audio_file": "audio/segments/s06_02_padded.wav"
+    },
+    {
+      "id": "s06_03",
+      "scene": 6,
+      "spoken": "Second, it always points perpendicular to the contours, in the direction of steepest increase.",
+      "caption": "2. It points in the direction of steepest increase, perpendicular to contours.",
+      "speech_duration": 6.816,
+      "pause_after": 0.4,
+      "total_duration": 7.216,
+      "audio_file": "audio/segments/s06_03_padded.wav"
+    },
+    {
+      "id": "s06_04",
+      "scene": 6,
+      "spoken": "And third, its magnitude equals the maximum directional derivative at that point. That is how mathematics finds the steepest way up.",
+      "caption": "3. Its magnitude is the maximum directional derivative at that point.",
+      "speech_duration": 9.768,
+      "pause_after": 1.2,
+      "total_duration": 10.968,
+      "audio_file": "audio/segments/s06_04_padded.wav"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "index": 1,
+    "start": 0.0,
+    "end": 5.016,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_001.png"
+  },
+  {
+    "index": 2,
+    "start": 5.616,
+    "end": 13.943999999999999,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_002.png"
+  },
+  {
+    "index": 3,
+    "start": 14.644,
+    "end": 24.436,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_003.png"
+  },
+  {
+    "index": 4,
+    "start": 25.036,
+    "end": 29.452,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_004.png"
+  },
+  {
+    "index": 5,
+    "start": 30.467,
+    "end": 40.139,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_005.png"
+  },
+  {
+    "index": 6,
+    "start": 40.639,
+    "end": 52.567,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_006.png"
+  },
+  {
+    "index": 7,
+    "start": 53.067,
+    "end": 59.091,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_007.png"
+  },
+  {
+    "index": 8,
+    "start": 59.491,
+    "end": 72.475,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_008.png"
+  },
+  {
+    "index": 9,
+    "start": 73.267,
+    "end": 84.475,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_009.png"
+  },
+  {
+    "index": 10,
+    "start": 84.975,
+    "end": 98.895,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_010.png"
+  },
+  {
+    "index": 11,
+    "start": 99.395,
+    "end": 111.659,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_011.png"
+  },
+  {
+    "index": 12,
+    "start": 112.159,
+    "end": 124.543,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_012.png"
+  },
+  {
+    "index": 13,
+    "start": 125.043,
+    "end": 130.107,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_013.png"
+  },
+  {
+    "index": 14,
+    "start": 130.9,
+    "end": 141.076,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_014.png"
+  },
+  {
+    "index": 15,
+    "start": 141.576,
+    "end": 151.2,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_015.png"
+  },
+  {
+    "index": 16,
+    "start": 151.7,
+    "end": 161.42,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_016.png"
+  },
+  {
+    "index": 17,
+    "start": 161.92,
+    "end": 172.576,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_017.png"
+  },
+  {
+    "index": 18,
+    "start": 173.076,
+    "end": 185.412,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_018.png"
+  },
+  {
+    "index": 19,
+    "start": 186.2,
+    "end": 195.944,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_019.png"
+  },
+  {
+    "index": 20,
+    "start": 196.444,
+    "end": 204.964,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_020.png"
+  },
+  {
+    "index": 21,
+    "start": 205.364,
+    "end": 219.572,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_021.png"
+  },
+  {
+    "index": 22,
+    "start": 220.072,
+    "end": 227.872,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_022.png"
+  },
+  {
+    "index": 23,
+    "start": 228.272,
+    "end": 236.336,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_023.png"
+  },
+  {
+    "index": 24,
+    "start": 236.836,
+    "end": 245.884,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_024.png"
+  },
+  {
+    "index": 25,
+    "start": 246.284,
+    "end": 260.228,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_025.png"
+  },
+  {
+    "index": 26,
+    "start": 261.033,
+    "end": 264.777,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_026.png"
+  },
+  {
+    "index": 27,
+    "start": 265.177,
+    "end": 271.129,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_027.png"
+  },
+  {
+    "index": 28,
+    "start": 271.529,
+    "end": 278.345,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_028.png"
+  },
+  {
+    "index": 29,
+    "start": 278.745,
+    "end": 288.513,
+    "png": "/Users/ansarimehran/Desktop/M3-Video/media/sub_overlays/cue_029.png"
+  }
+]

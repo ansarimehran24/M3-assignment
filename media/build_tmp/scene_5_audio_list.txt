@@ -1,0 +1,7 @@
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s05_01_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s05_02_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s05_03_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s05_04_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s05_05_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s05_06_padded.wav'
+file '/Users/ansarimehran/Desktop/M3-Video/audio/segments/s05_07_padded.wav'

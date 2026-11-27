@@ -1,0 +1,42 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{101820}
+\definecolor{teal}{HTML}{2B7A78}
+\definecolor{amber}{HTML}{D97706}
+
+\begin{document}
+
+\begin{center}
+    {\Large \textbf{6-Scene Storyboard: The Gradient}}\\[4pt]
+    {\large How Mathematics Finds the Steepest Way Up}\\[6pt]
+    {\small \color{teal} Linear Algebra and Calculus (M3) $\bullet$ Internal Assessment}
+\end{center}
+
+\vspace{6pt}
+\noindent\textbf{Learning Objective:} By the end of this video, a student should understand what the gradient represents, how partial derivatives form the gradient vector, why the gradient points in the direction of steepest increase, and how the directional derivative measures change along a chosen direction.
+
+\vspace{4pt}
+\noindent\textbf{Core Worked Example:} $f(x, y) = \dfrac{x^2 + y^2}{2}$ at $P = (1, 1)$, where $f(1,1) = 1$, $\nabla f(1,1) = \begin{bmatrix} 1 \\ 1 \end{bmatrix}$, $\|\nabla f(1,1)\| = \sqrt{2}$, $D_{\mathbf{u}}f(1,1) = \sqrt{2}$ along $\mathbf{u} = \frac{1}{\sqrt{2}}\begin{bmatrix} 1 \\ 1 \end{bmatrix}$, and $D_{\mathbf{v}}f(1,1) = 1$ along $\mathbf{v} = \begin{bmatrix} 1 \\ 0 \end{bmatrix}$.
+
+\vspace{10pt}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}p{2.5cm} p{2.8cm} p{4.6cm} p{4.8cm}@{}}
+\toprule
+\textbf{Scene} & \textbf{Purpose} & \textbf{Visual Plan} & \textbf{Narration \& Math Plan} \\
+\midrule
+\textbf{1. The Hook} \newline (0:00--0:30) & Spark curiosity and motivate steepest ascent. & Dark midnight-navy screen, single ivory point appears, teal 3D surface $z=f(x,y)$ reveals, candidate slope arrows branch outward, title card appears. & Ask which direction climbs uphill fastest from a point on a landscape; introduce the gradient without revealing the formula yet. \\
+\textbf{2. Concept Intro} \newline (0:30--1:13) & Define 2-variable scalar function and evaluate at $P=(1,1)$. & Display $f(x,y)=\frac{x^2+y^2}{2}$. Animate $(x,y)$ on ground plane mapping vertically to height $z$. Connect $(1,1,0)$ to $(1,1,1)$. & Explain how each input pair $(x,y)$ assigns one height $z$, and compute $f(1,1) = \frac{1^2+1^2}{2} = 1$. \\
+\textbf{3. Partial Derivatives} \newline (1:13--2:11) & Show axis-aligned slopes and assemble $\nabla f$. & Cross-section curve along $x$ ($y=1$ fixed) and along $y$ ($x=1$ fixed) with tangent lines. Assemble components into column vector. & Compute $\frac{\partial f}{\partial x}=x$ and $\frac{\partial f}{\partial y}=y$; pack into $\nabla f(1,1)=\begin{bmatrix}1\\1\end{bmatrix}$. \\
+\textbf{4. Contour Geometry} \newline (2:11--3:06) & Visual centerpiece: show why $\nabla f$ points uphill. & Transition 3D surface to top-down concentric contour circles. Draw $\nabla f(1,1)$ radially outward with right-angle marker to tangent; show $-\nabla f$ inward. & Explain zero change along contours ($\Delta f=0$), so crossing contours perpendicularly maximizes height gain; $+\nabla f$ is uphill, $-\nabla f$ is downhill. \\
+\textbf{5. Directional Derivatives} \newline (3:06--4:21) & Compare $\mathbf{u}$ and $\mathbf{v}$ using the dot product. & Plot unit vectors $\mathbf{u}=\frac{1}{\sqrt{2}}[1,1]^T$ and $\mathbf{v}=[1,0]^T$ with slope comparison bars, angle $\theta$, and projection. & Compute $D_{\mathbf{u}}f=\nabla f\cdot\mathbf{u}=\sqrt{2}\approx 1.414$ vs.\ $D_{\mathbf{v}}f=1$. Show $\nabla f\cdot\mathbf{w}=\|\nabla f\|\cos\theta$ peaks at $\theta=0$. \\
+\textbf{6. Summary \& Credits} \newline (4:21--4:58) & Reinforce takeaways and disclose tools/sources. & Calm contour map with 3 numbered takeaways, end card (\textit{The Gradient}), and readable credits frame. & Recap partial derivatives, perpendicular steepest ascent, and maximum slope magnitude. \\
+\bottomrule
+\end{tabular}
+
+\end{document}

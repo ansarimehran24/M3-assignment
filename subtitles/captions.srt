@@ -1,0 +1,141 @@
+1
+00:00:00,000 --> 00:00:05,016
+Imagine standing at a single point on a smooth,
+curved landscape.
+
+2
+00:00:05,616 --> 00:00:13,944
+If you wanted to move uphill as quickly as possible, how
+would you know which direction to choose?
+
+3
+00:00:14,644 --> 00:00:24,436
+Infinitely many paths branch outward—some gentle, some
+level, and one steeper than all the rest.
+
+4
+00:00:25,036 --> 00:00:29,452
+The tool that finds that exact direction is
+called the gradient.
+
+5
+00:00:30,467 --> 00:00:40,139
+Consider the scalar function: f(x, y) = (x² +
+y²) / 2.
+
+6
+00:00:40,639 --> 00:00:52,567
+Each input pair (x, y) on the ground plane
+produces one height z on the surface.
+
+7
+00:00:53,067 --> 00:00:59,091
+Let us focus on the point P = (1, 1).
+
+8
+00:00:59,491 --> 00:01:12,475
+At P = (1, 1), the height is f(1, 1) = (1² + 1²)
+/ 2 = 1.
+
+9
+00:01:13,267 --> 00:01:24,475
+To measure slope in two dimensions, we slice the
+landscape one direction at a time.
+
+10
+00:01:24,975 --> 00:01:38,895
+Hold y fixed and move along x: ∂f/∂x = x. At (1,
+1), the x-slope is 1.
+
+11
+00:01:39,395 --> 00:01:51,659
+Hold x fixed and move along y: ∂f/∂y = y. At (1,
+1), the y-slope is also 1.
+
+12
+00:01:52,159 --> 00:02:04,543
+Packing both partial derivatives into one vector
+forms the gradient, ∇f.
+
+13
+00:02:05,043 --> 00:02:10,107
+At P = (1, 1), the gradient vector is ∇f(1, 1) =
+[1, 1]ᵀ.
+
+14
+00:02:10,900 --> 00:02:21,076
+Looking straight down, we can represent the
+surface using contour lines.
+
+15
+00:02:21,576 --> 00:02:31,200
+Each contour connects points of equal
+height—here, concentric circles.
+
+16
+00:02:31,700 --> 00:02:41,420
+At P = (1, 1), the gradient vector [1, 1]ᵀ
+points radially outward.
+
+17
+00:02:41,920 --> 00:02:52,576
+The gradient is perpendicular to the contour. Moving
+along the contour gives zero height change.
+
+18
+00:02:53,076 --> 00:03:05,412
+Crossing contours at a right angle changes height
+fastest: +∇f points uphill, −∇f points downhill.
+
+19
+00:03:06,200 --> 00:03:15,944
+Let us test this numerically by measuring the
+slope along two unit directions from P = (1, 1).
+
+20
+00:03:16,444 --> 00:03:24,964
+First, take the gradient's unit direction: u =
+(1/√2)[1, 1]ᵀ.
+
+21
+00:03:25,364 --> 00:03:39,572
+Directional derivative: D_u f(1,1) = ∇f(1,1) · u
+= √2 ≈ 1.414.
+
+22
+00:03:40,072 --> 00:03:47,872
+Compare with another unit direction: v = [1, 0]ᵀ
+along the x-axis.
+
+23
+00:03:48,272 --> 00:03:56,336
+Here, D_v f(1,1) = ∇f(1,1) · v = 1.
+
+24
+00:03:56,836 --> 00:04:05,884
+The dot product equals ||∇f|| · cos(θ), where θ
+is the angle from the gradient.
+
+25
+00:04:06,284 --> 00:04:20,228
+When aligned with ∇f (θ = 0), cos(θ) = 1, giving
+the maximum slope ||∇f(1,1)|| = √2.
+
+26
+00:04:21,033 --> 00:04:24,777
+Let us summarize what we discovered.
+
+27
+00:04:25,177 --> 00:04:31,129
+1. The gradient combines partial derivatives
+into a single vector.
+
+28
+00:04:31,529 --> 00:04:38,345
+2. It points in the direction of steepest
+increase, perpendicular to contours.
+
+29
+00:04:38,745 --> 00:04:48,513
+3. Its magnitude is the maximum directional
+derivative at that point.
